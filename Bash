@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit - Diamond Manager Pro"
+git branch -M main
+git remote add origin TU_LINK_DEL_REPOSITORIO
+git push -u origin main
